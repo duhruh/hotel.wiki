@@ -1,1 +1,1 @@
-Welcome to the hotel wiki!!!!! search
+Welcome to the hotel wiki!!!!!
