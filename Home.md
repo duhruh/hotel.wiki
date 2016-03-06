@@ -1,5 +1,8 @@
 # GitLab
 
+```js
+console.log("hello");
+```
 :smile:
 
 [![build status](https://ci.gitlab.com/projects/1/status.svg?ref=master)](https://ci.gitlab.com/projects/1?ref=master)
