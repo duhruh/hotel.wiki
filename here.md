@@ -1,1 +1,5 @@
-gh:code:master => (davidrivera/hotel/lib/hotel.rb#L20-L25)
+# These are my docs
+
+jfdsklfdsnklsdnkl
+
+gh:code:master => (davidrivera/hotel/blob/master/lib/hotel/store.rb#L10-L14)
