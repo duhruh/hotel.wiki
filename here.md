@@ -2,4 +2,4 @@
 
 jfdsklfdsnklsdnkl
 
-gh:code:master => (davidrivera/hotel/lib/hotel/store.rb#L10-L14)
+gh:code:master => (davidrivera/hotel/lib/hotel/store.rb#L10-L10)
